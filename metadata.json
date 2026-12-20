@@ -1,0 +1,6 @@
+{
+  "name": "FarmaLab — Laboratorio de Creación de Medicinas",
+  "description": "Laboratorio interactivo para formular medicamentos, combinar principios activos, simular perfiles farmacocinéticos, ejecutar síntesis por lotes y gestionar reactivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

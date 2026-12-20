@@ -1,11 +1,30 @@
-<div align="center">
+# FarmaLab — Laboratorio de Creación de Medicinas
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Aplicación web construida con **React 19 + Vite + TypeScript + Tailwind CSS**, lista para desplegarse como sitio estático en **Vercel** sin variables de entorno ni servidor backend.
 
-  <h1>Built with AI Studio</h2>
+## Despliegue en Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### Opción 1: Desde GitHub (recomendada)
+1. Sube este proyecto a un repositorio en GitHub.
+2. En [Vercel](https://vercel.com/new), selecciona **Add New Project** e importa tu repositorio.
+3. Vercel detectará automáticamente la configuración de `vercel.json`:
+   - **Framework Preset:** `Vite`
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+4. Haz clic en **Deploy**. No requiere variables de entorno.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Opción 2: Con Vercel CLI
+```bash
+npm install
+npm run build
+npx vercel --prod
+```
 
-</div>
+## Desarrollo local
+```bash
+npm install
+npm run dev
+```
+
+## Persistencia
+Los datos (fórmulas, reactivos, lotes de síntesis y ensayos in-vitro) se guardan automáticamente en el `localStorage` del navegador.
